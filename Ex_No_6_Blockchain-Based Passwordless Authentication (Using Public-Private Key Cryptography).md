@@ -113,4 +113,8 @@ Uses Ethereum's built-in cryptographic functions.
 
 Inspired by Web3 login solutions like MetaMask authentication.
 
+# Output:
+<img width="1600" height="722" alt="image" src="https://github.com/user-attachments/assets/873a7d1f-eedc-48c9-849d-bf9bdc32b204" />
+
 # RESULT: 
+Thus, the blockchain-based passwordless authentication system using public-private key cryptography was successfully implemented. The user was registered using their Ethereum public key, and authentication was performed by signing a random challenge message with the corresponding private key. The smart contract verified the digital signature and granted access to authorized users without requiring a password. Hence, the system provides secure, decentralized, and phishing-resistant authentication.
